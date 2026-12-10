@@ -1,6 +1,6 @@
 # Ex.No.10 – Content Creation Using Prompt Patterns
 
-**Date:** 08-12-2026
+**Date:** 10-12-2026
 
 **Reg. No.:** 212224060256 
 
@@ -122,15 +122,8 @@ Renewable energy is obtained from naturally replenished resources such as sunlig
 Renewable energy systems convert naturally available energy into useful electrical or thermal energy. Solar photovoltaic panels convert sunlight into electricity, while wind turbines convert the kinetic energy of wind into mechanical and electrical energy.
 
 ### Solar Energy Generation – Block Diagram
+<img width="298" height="647" alt="image" src="https://github.com/user-attachments/assets/58ed457d-c8a9-42f9-9fb4-a8f1c13b67d1" />
 
-```mermaid
-flowchart TD
-    A[Sunlight] --> B[Solar Panel]
-    B --> C[DC Electricity]
-    C --> D[Inverter]
-    D --> E[AC Electricity]
-    E --> F[Electrical Load]
-```
 
 ### Applications
 
@@ -248,16 +241,8 @@ This approach can support earlier intervention and reduce unnecessary hospital v
 Artificial intelligence supports healthcare through automated data analysis, pattern recognition and predictive modelling. It can assist healthcare professionals in medical diagnosis, patient monitoring and treatment planning.
 
 ### System Architecture – Block Diagram
+<img width="337" height="922" alt="image" src="https://github.com/user-attachments/assets/e6722513-2d83-4485-b746-86f8f9633da6" />
 
-```mermaid
-flowchart TD
-    A[Patient] --> B[Medical Sensors]
-    B --> C[Data Collection]
-    C --> D[AI-Based Processing]
-    D --> E[Prediction and Analysis]
-    E --> F[Alert Generation]
-    F --> G[Healthcare Professional Review]
-```
 
 ### Working Principle
 
