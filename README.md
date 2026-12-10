@@ -228,6 +228,8 @@ This approach can support earlier intervention and reduce unnecessary hospital v
 
 **Observation:** Decision making identifies a suitable healthcare application, while tail generation improves technical depth.
 
+
+
 ## Version 4 – Answer Engineering, Menu Actions, Fact Check List and Semantic Filtering
 
 **Prompt:**
@@ -239,6 +241,7 @@ This approach can support earlier intervention and reduce unnecessary hospital v
 ### Introduction
 
 Artificial intelligence supports healthcare through automated data analysis, pattern recognition and predictive modelling. It can assist healthcare professionals in medical diagnosis, patient monitoring and treatment planning.
+
 
 ### System Architecture – Block Diagram
 <img width="400" height="600" alt="image" src="https://github.com/user-attachments/assets/e6722513-2d83-4485-b746-86f8f9633da6" />
